@@ -7,7 +7,7 @@ Déclinaison Windows du projet [RedStar Themes pour VS Code](..\VSCodeThemes\Red
 - **RedStar Dark** : noir éditorial, rouge signalétique et blanc.
 - **RedStar Light** : gris papier, rouge signalétique et noir.
 
-Chaque variante contient un wallpaper PNG composé à partir des références constructivistes du projet VS Code, avec diagonales, aplats rouges et architecture géométrique.
+Chaque variante contient trois wallpapers JPEG composés à partir des références constructivistes du projet VS Code, avec diagonales, aplats rouges et architecture géométrique.
 
 ## Installation
 
@@ -38,12 +38,14 @@ Set-ExecutionPolicy -Scope Process Bypass
 
 ## Sources des photographies
 
-Les wallpapers utilisent quatre photographies téléchargées depuis Unsplash, puis recadrées et colorisées localement :
+Les wallpapers utilisent quatre photographies téléchargées depuis Unsplash, puis recadrées et colorisées localement. Les fichiers produits dans `wallpapers\` sont des créations dérivées du projet ; ils ne sont pas les fichiers originaux téléchargés.
 
 - [Brutalist concrete building in park](https://unsplash.com/photos/brutalist-concrete-building-in-park-lvVGWsmbFro), Mattia Revelant.
 - [Brutalist concrete apartment building with balconies](https://unsplash.com/photos/brutalist-concrete-apartment-building-with-balconies-ShffXM6u-jo), Kristina Latypova.
 - [Concrete brutalist architecture with a covered walkway](https://unsplash.com/photos/concrete-brutalist-architecture-with-a-covered-walkway-W99h5_eIHNw), Julia Taubitz.
 - [Concrete brutalist architecture with stairs and columns](https://unsplash.com/photos/concrete-brutalist-architecture-with-stairs-and-columns-WLh77OQU1xI), Julia Taubitz.
+
+Les photographies restent soumises à la [Unsplash License](https://unsplash.com/license). Les crédits des photographes sont conservés avec les liens ci-dessus ; la licence du code, des fichiers `.theme`, des scripts et des créations produites par ce dépôt est distincte.
 
 ## Variantes
 

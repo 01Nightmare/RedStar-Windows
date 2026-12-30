@@ -1,0 +1,55 @@
+[Theme]
+DisplayName=RedStar Dark
+BrandImage=brand\RedStar-Dark.png
+ThemeId={C4F45C45-8A7D-4E6F-9B52-000000000003}
+
+[Control Panel\Desktop]
+Wallpaper=wallpapers\RedStar-Dark\redstar-dark-1.jpg
+TileWallpaper=0
+WallpaperStyle=10
+
+[Slideshow]
+Interval=1800000
+Shuffle=1
+ImagesRootPath=wallpapers\RedStar-Dark
+Item0Path=wallpapers\RedStar-Dark\redstar-dark-1.jpg
+Item1Path=wallpapers\RedStar-Dark\redstar-dark-2.jpg
+Item2Path=wallpapers\RedStar-Dark\redstar-dark-3.jpg
+
+[VisualStyles]
+Path=%ResourceDir%\Themes\Aero\Aero.msstyles
+ColorStyle=NormalColor
+Size=NormalSize
+AutoColorization=0
+ColorizationColor=0xC4D90429
+ColorizationAfterglow=0xC4D90429
+ColorizationColorBalance=85
+ColorizationAfterglowBalance=100
+ColorizationBlurBalance=0
+ColorizationGlassAttribute=1
+ColorizationOpaqueBlend=1
+ColorizationPrevalence=1
+SystemMode=Dark
+AppMode=Dark
+VisualStyleVersion=10
+
+[MasterThemeSelector]
+MTSM=DABJDKT
+
+[Control Panel\Colors]
+ActiveTitle=11 11 11
+InactiveTitle=11 11 11
+TitleText=255 255 255
+InactiveTitleText=136 136 136
+Window=17 17 17
+WindowText=248 248 248
+Menu=23 23 23
+MenuText=232 232 232
+Hilight=125 11 35
+HilightText=255 255 255
+ButtonFace=42 42 42
+ButtonText=255 255 255
+GrayText=119 119 119
+HotTrackingColor=255 75 104
+Scrollbar=23 23 23
+

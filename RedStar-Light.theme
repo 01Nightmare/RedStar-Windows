@@ -1,0 +1,55 @@
+[Theme]
+DisplayName=RedStar Light
+BrandImage=brand\RedStar-Light.png
+ThemeId={D5F45C45-8A7D-4E6F-9B52-000000000004}
+
+[Control Panel\Desktop]
+Wallpaper=wallpapers\RedStar-Light\redstar-light-1.jpg
+TileWallpaper=0
+WallpaperStyle=10
+
+[Slideshow]
+Interval=1800000
+Shuffle=1
+ImagesRootPath=wallpapers\RedStar-Light
+Item0Path=wallpapers\RedStar-Light\redstar-light-1.jpg
+Item1Path=wallpapers\RedStar-Light\redstar-light-2.jpg
+Item2Path=wallpapers\RedStar-Light\redstar-light-3.jpg
+
+[VisualStyles]
+Path=%ResourceDir%\Themes\Aero\Aero.msstyles
+ColorStyle=NormalColor
+Size=NormalSize
+AutoColorization=0
+ColorizationColor=0xC4D90429
+ColorizationAfterglow=0xC4D90429
+ColorizationColorBalance=85
+ColorizationAfterglowBalance=100
+ColorizationBlurBalance=0
+ColorizationGlassAttribute=1
+ColorizationOpaqueBlend=1
+ColorizationPrevalence=1
+SystemMode=Light
+AppMode=Light
+VisualStyleVersion=10
+
+[MasterThemeSelector]
+MTSM=DABJDKT
+
+[Control Panel\Colors]
+ActiveTitle=229 229 229
+InactiveTitle=242 242 242
+TitleText=17 17 17
+InactiveTitleText=119 119 119
+Window=248 248 248
+WindowText=17 17 17
+Menu=242 242 242
+MenuText=17 17 17
+Hilight=255 214 222
+HilightText=17 17 17
+ButtonFace=229 229 229
+ButtonText=17 17 17
+GrayText=138 138 138
+HotTrackingColor=196 0 37
+Scrollbar=229 229 229
+

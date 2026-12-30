@@ -1,0 +1,55 @@
+[Theme]
+DisplayName=RedStar Forge Light
+BrandImage=brand\RedStar-Forge-Light.png
+ThemeId={B3F45C45-8A7D-4E6F-9B52-000000000002}
+
+[Control Panel\Desktop]
+Wallpaper=wallpapers\RedStar-Forge-Light\redstar-forge-light-1.jpg
+TileWallpaper=0
+WallpaperStyle=10
+
+[Slideshow]
+Interval=1800000
+Shuffle=1
+ImagesRootPath=wallpapers\RedStar-Forge-Light
+Item0Path=wallpapers\RedStar-Forge-Light\redstar-forge-light-1.jpg
+Item1Path=wallpapers\RedStar-Forge-Light\redstar-forge-light-2.jpg
+Item2Path=wallpapers\RedStar-Forge-Light\redstar-forge-light-3.jpg
+
+[VisualStyles]
+Path=%ResourceDir%\Themes\Aero\Aero.msstyles
+ColorStyle=NormalColor
+Size=NormalSize
+AutoColorization=0
+ColorizationColor=0xC4C82822
+ColorizationAfterglow=0xC4C82822
+ColorizationColorBalance=80
+ColorizationAfterglowBalance=100
+ColorizationBlurBalance=0
+ColorizationGlassAttribute=1
+ColorizationOpaqueBlend=1
+ColorizationPrevalence=1
+SystemMode=Light
+AppMode=Light
+VisualStyleVersion=10
+
+[MasterThemeSelector]
+MTSM=DABJDKT
+
+[Control Panel\Colors]
+ActiveTitle=239 229 223
+InactiveTitle=247 243 239
+TitleText=58 23 26
+InactiveTitleText=119 109 102
+Window=255 253 252
+WindowText=36 31 29
+Menu=247 243 239
+MenuText=57 47 43
+Hilight=242 200 201
+HilightText=36 31 29
+ButtonFace=231 222 215
+ButtonText=36 31 29
+GrayText=155 147 139
+HotTrackingColor=154 15 24
+Scrollbar=239 229 223
+
