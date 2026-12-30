@@ -1,6 +1,6 @@
 # RedStar Windows Themes
 
-Déclinaison Windows du projet [RedStar Themes pour VS Code](..\VSCodeThemes\RedStar). Le pack reprend ses quatre familles :
+Déclinaison Windows du projet [RedStar Themes pour VS Code](https://github.com/01Nightmare/RedStar). Le pack reprend ses quatre familles :
 
 - **RedStar-Forge Dark** : noir charbon, rouge révolution, or sourd et ivoire.
 - **RedStar-Forge Light** : papier ivoire, vermillon, brun-encre et or.

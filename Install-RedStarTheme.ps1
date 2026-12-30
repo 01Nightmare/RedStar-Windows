@@ -29,9 +29,13 @@ if (-not (Test-Path $sourceFolder -PathType Container)) {
 if (-not (Test-Path $sourceBrandImage -PathType Leaf)) {
     throw "Image de marque introuvable : $sourceBrandImage"
 }
-$wallpapers = Get-ChildItem $sourceFolder -Filter "$wallpaperPrefix-*.jpg" -File
-if ($wallpapers.Count -ne 3) {
-    throw "Trois wallpapers sont requis dans $sourceFolder ; $($wallpapers.Count) trouvé(s)."
+$requiredWallpapers = 1..3 | ForEach-Object {
+    Join-Path $sourceFolder "$wallpaperPrefix-$_.jpg"
+}
+foreach ($wallpaper in $requiredWallpapers) {
+    if (-not (Test-Path $wallpaper -PathType Leaf)) {
+        throw "Wallpaper requis introuvable : $wallpaper"
+    }
 }
 
 New-Item -ItemType Directory -Force -Path $destinationFolder | Out-Null
@@ -46,8 +50,5 @@ $theme = $theme -replace 'Item1Path=wallpapers\\[^\r\n]+', "Item1Path=$(Join-Pat
 $theme = $theme -replace 'Item2Path=wallpapers\\[^\r\n]+', "Item2Path=$(Join-Path $destinationFolder "$wallpaperPrefix-3.jpg")"
 Set-Content $installedTheme $theme -Encoding Unicode
 & "$env:SystemRoot\System32\rundll32.exe" 'themecpl.dll,OpenThemeAction' $installedTheme
-if ($LASTEXITCODE -ne 0) {
-    throw "Windows n'a pas pu ouvrir le thème installé : $installedTheme"
-}
 
 Write-Host "Thème installé : $Variant"

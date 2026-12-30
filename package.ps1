@@ -28,6 +28,7 @@ try {
     $themeContent = $themeContent -replace 'Item2Path=wallpapers\\[^\r\n]+', "Item2Path=DesktopBackground\$($package.Folder)\$($package.Prefix)-3.jpg"
     Set-Content (Join-Path $stage $package.Theme) $themeContent -Encoding ASCII
     Copy-Item (Join-Path $root "brand\$($package.Folder).png") $stage
+    Copy-Item (Join-Path $root 'NOTICE.txt') $stage
     Copy-Item (Join-Path $root "wallpapers\$($package.Folder)\*.jpg") $stageImages
     Copy-Item (Join-Path $root "wallpapers\$($package.Folder)\*.jpg") $stage
 
@@ -48,6 +49,7 @@ try {
         '.Set DestinationDir=.'
         $package.Theme
         $package.Folder + '.png'
+        'NOTICE.txt'
         ".Set DestinationDir=DesktopBackground\$($package.Folder)"
         "$($package.Prefix)-1.jpg"
         "$($package.Prefix)-2.jpg"
