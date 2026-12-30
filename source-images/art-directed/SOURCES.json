@@ -1,0 +1,42 @@
+[
+  {
+    "file": "art-directed/trellick-service-tower.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Trellick_Tower_service_tower_from_below.jpg",
+    "direct": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Trellick_Tower_service_tower_from_below.jpg",
+    "author": "Banalities",
+    "license": "CC BY 2.0",
+    "dimensions": "4224x2376",
+    "variants": ["RedStar-Forge-Dark"],
+    "modification": "Cropped, colour-treated and overlaid with RedStar geometric accents."
+  },
+  {
+    "file": "art-directed/brutalist-building-looking-up.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Brutalist_building_side_looking_up.jpg",
+    "direct": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Brutalist_building_side_looking_up.jpg",
+    "author": "Banalities",
+    "license": "CC BY 2.0",
+    "dimensions": "4224x2376",
+    "variants": ["RedStar-Forge-Light"],
+    "modification": "Cropped, colour-treated and overlaid with RedStar geometric accents."
+  },
+  {
+    "file": "unsplash/brutalist-02.jpg",
+    "page": "https://unsplash.com/photos/brutalist-concrete-apartment-building-with-balconies-ShffXM6u-jo",
+    "direct": "https://images.unsplash.com/photo-1767541448022-aade43df3972",
+    "author": "Kristina Latypova",
+    "license": "Unsplash License",
+    "dimensions": "2560x1707",
+    "variants": ["RedStar-Dark"],
+    "modification": "Cropped, colour-treated and overlaid with RedStar geometric accents."
+  },
+  {
+    "file": "art-directed/uf-a-concrete-building.jpg",
+    "page": "https://unsplash.com/photos/white-concrete-building-under-blue-sky-during-daytime-4BLmfd8VUzU",
+    "direct": "https://images.unsplash.com/photo-1628848427006-43ffd87cdff4",
+    "author": "Fedor Shlyapnikov",
+    "license": "Unsplash License",
+    "dimensions": "6000x4000",
+    "variants": ["RedStar-Light"],
+    "modification": "Cropped, colour-treated and overlaid with RedStar geometric accents."
+  }
+]

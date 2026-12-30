@@ -3,8 +3,9 @@ RedStar Windows Themes
 The code, theme files, scripts, generated wallpapers and packaging metadata in
 this repository are distributed under the MIT License, unless stated otherwise.
 
-The source photographs in source-images\unsplash and the derived wallpapers
-refer to photographs published on Unsplash:
+The source photographs in source-images\unsplash, source-images\art-directed
+and the derived wallpapers refer to photographs published under the licenses
+listed in source-images\art-directed\SOURCES.json.
 
 - Mattia Revelant:
   https://unsplash.com/photos/brutalist-concrete-building-in-park-lvVGWsmbFro
@@ -15,7 +16,7 @@ refer to photographs published on Unsplash:
 - Julia Taubitz:
   https://unsplash.com/photos/concrete-brutalist-architecture-with-stairs-and-columns-WLh77OQU1xI
 
-Photographs and derived uses remain subject to the Unsplash License:
+Unsplash photographs and derived uses remain subject to the Unsplash License:
 https://unsplash.com/license
 
 Additional art-directed source photographs:

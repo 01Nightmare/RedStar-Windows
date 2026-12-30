@@ -50,7 +50,7 @@ Le générateur produit trois cadrages 16:9 par variante, avec une colorimétrie
 
 ## Sources des photographies
 
-Les wallpapers utilisent quatre photographies téléchargées depuis Unsplash, puis recadrées et colorisées localement. Les fichiers produits dans `wallpapers\` sont des créations dérivées du projet ; ils ne sont pas les fichiers originaux téléchargés.
+Les wallpapers utilisent des photographies provenant d'Unsplash et de Wikimedia Commons, puis recadrées et colorisées localement. Les fichiers produits dans `wallpapers\` sont des créations dérivées du projet ; ils ne sont pas les fichiers originaux téléchargés. Le détail des sources, licences et variantes est conservé dans [`source-images/art-directed/SOURCES.json`](source-images/art-directed/SOURCES.json).
 
 - [Brutalist concrete building in park](https://unsplash.com/photos/brutalist-concrete-building-in-park-lvVGWsmbFro), Mattia Revelant.
 - [Brutalist concrete apartment building with balconies](https://unsplash.com/photos/brutalist-concrete-apartment-building-with-balconies-ShffXM6u-jo), Kristina Latypova.
