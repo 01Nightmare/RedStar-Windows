@@ -1,0 +1,63 @@
+# RedStar Windows Themes
+
+Déclinaison Windows du projet [RedStar Themes pour VS Code](..\VSCodeThemes\RedStar). Le pack reprend ses quatre familles :
+
+- **RedStar-Forge Dark** : noir charbon, rouge révolution, or sourd et ivoire.
+- **RedStar-Forge Light** : papier ivoire, vermillon, brun-encre et or.
+- **RedStar Dark** : noir éditorial, rouge signalétique et blanc.
+- **RedStar Light** : gris papier, rouge signalétique et noir.
+
+Chaque variante contient un wallpaper PNG composé à partir des références constructivistes du projet VS Code, avec diagonales, aplats rouges et architecture géométrique.
+
+## Installation
+
+La méthode recommandée est d'utiliser l'un des installateurs `.cmd` :
+
+1. Double-cliquer sur `Install-RedStar-Forge-Dark.cmd`, `Install-RedStar-Forge-Light.cmd`, `Install-RedStar-Dark.cmd` ou `Install-RedStar-Light.cmd`.
+2. Le script copie le thème et son image dans `%LOCALAPPDATA%\Microsoft\Windows\Themes\RedStar`.
+3. Windows ouvre automatiquement le thème installé.
+
+Cette méthode évite les problèmes de chemins relatifs des fichiers `.themepack`. Une publication n'est pas nécessaire pour installer un thème Windows localement.
+
+Les fichiers `.theme` utilisent uniquement les mécanismes natifs de Windows : fond d'écran, couleurs classiques et style Aero. Les couleurs des applications modernes peuvent varier selon le mode clair/sombre de Windows.
+
+## Créer les packages installables
+
+Depuis PowerShell dans ce dossier :
+
+```powershell
+.\package.ps1
+```
+
+Le dossier `packages` contiendra alors quatre fichiers `.themepack` pour la distribution. Pour une installation locale fiable, utilise plutôt les fichiers `.cmd` décrits ci-dessus. Si PowerShell bloque les scripts, lancer uniquement pour la session courante :
+
+```powershell
+Set-ExecutionPolicy -Scope Process Bypass
+.\package.ps1
+```
+
+## Sources des photographies
+
+Les wallpapers utilisent quatre photographies téléchargées depuis Unsplash, puis recadrées et colorisées localement :
+
+- [Brutalist concrete building in park](https://unsplash.com/photos/brutalist-concrete-building-in-park-lvVGWsmbFro), Mattia Revelant.
+- [Brutalist concrete apartment building with balconies](https://unsplash.com/photos/brutalist-concrete-apartment-building-with-balconies-ShffXM6u-jo), Kristina Latypova.
+- [Concrete brutalist architecture with a covered walkway](https://unsplash.com/photos/concrete-brutalist-architecture-with-a-covered-walkway-W99h5_eIHNw), Julia Taubitz.
+- [Concrete brutalist architecture with stairs and columns](https://unsplash.com/photos/concrete-brutalist-architecture-with-stairs-and-columns-WLh77OQU1xI), Julia Taubitz.
+
+## Variantes
+
+| Fichier | Direction |
+| --- | --- |
+| `RedStar-Forge-Dark.theme` | REDSTAR-Forge sombre, chaleureux et industriel |
+| `RedStar-Forge-Light.theme` | Papier d'affiche clair et constructiviste |
+| `RedStar-Dark.theme` | Noir éditorial et rouge signalétique |
+| `RedStar-Light.theme` | Gris papier, blanc et rouge vif |
+
+## Licence
+
+MIT, conformément au projet VS Code RedStar.
+
+## Audit et amélioration
+
+Le processus de référence pour auditer, améliorer, valider et publier les thèmes est décrit dans [`THEME-AUDIT-PROMPT.md`](THEME-AUDIT-PROMPT.md).
