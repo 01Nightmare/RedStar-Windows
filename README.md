@@ -36,6 +36,18 @@ Set-ExecutionPolicy -Scope Process Bypass
 .\package.ps1
 ```
 
+## Régénérer les wallpapers artistiques
+
+Les wallpapers art-directed peuvent être régénérés depuis les sources documentées dans `source-images\art-directed` :
+
+```powershell
+python -m pip install Pillow
+python tools\generate_wallpapers.py
+.\package.ps1
+```
+
+Le générateur produit trois cadrages 16:9 par variante, avec une colorimétrie dédiée et une zone gauche assombrie ou éclaircie pour préserver la lisibilité des icônes.
+
 ## Sources des photographies
 
 Les wallpapers utilisent quatre photographies téléchargées depuis Unsplash, puis recadrées et colorisées localement. Les fichiers produits dans `wallpapers\` sont des créations dérivées du projet ; ils ne sont pas les fichiers originaux téléchargés.
@@ -63,3 +75,5 @@ MIT, conformément au projet VS Code RedStar.
 ## Audit et amélioration
 
 Le processus de référence pour auditer, améliorer, valider et publier les thèmes est décrit dans [`THEME-AUDIT-PROMPT.md`](THEME-AUDIT-PROMPT.md).
+
+La direction artistique et le processus de sélection des wallpapers sont détaillés dans [`IMAGE-DIRECTION-PROMPT.md`](IMAGE-DIRECTION-PROMPT.md).

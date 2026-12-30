@@ -17,3 +17,15 @@ refer to photographs published on Unsplash:
 
 Photographs and derived uses remain subject to the Unsplash License:
 https://unsplash.com/license
+
+Additional art-directed source photographs:
+
+- Banalities, "Trellick Tower service tower from below", CC BY 2.0:
+  https://commons.wikimedia.org/wiki/File:Trellick_Tower_service_tower_from_below.jpg
+- Banalities, "Brutalist building side looking up", CC BY 2.0:
+  https://commons.wikimedia.org/wiki/File:Brutalist_building_side_looking_up.jpg
+- Kristina Latypova, "Brutalist concrete apartment building with balconies",
+  Unsplash License:
+  https://unsplash.com/photos/brutalist-concrete-apartment-building-with-balconies-ShffXM6u-jo
+- Fedor Shlyapnikov, "White concrete building under blue sky", Unsplash License:
+  https://unsplash.com/photos/white-concrete-building-under-blue-sky-during-daytime-4BLmfd8VUzU

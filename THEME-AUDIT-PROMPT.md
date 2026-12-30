@@ -15,6 +15,16 @@ Le projet décline l'identité du thème VS Code RedStar dans une direction cons
 
 Les compositions doivent conserver une esthétique géométrique, industrielle et graphique, avec diagonales, aplats rouges et architecture brutaliste.
 
+La passe artistique peut également explorer une atmosphère :
+
+- soviétique ou socialiste, sans propagande ni symboles politiques ajoutés artificiellement ;
+- monumentale, institutionnelle, industrielle ou infrastructurelle ;
+- sci-fi rétrofuturiste, cyberpunk sobre ou techno-industrielle ;
+- sombre, cinématique, brumeuse et contrastée ;
+- inspirée de l'architecture brutaliste, des stations, centrales, palais de la culture, tours, statues et grands espaces urbains.
+
+L'image doit rester élégante et crédible : éviter les clichés cyberpunk, les néons multicolores, les logos, les personnages dominants, les textes intégrés et les visuels reconnaissables issus de films, jeux ou licences commerciales.
+
 ### Objectif
 
 Créer des thèmes Windows cohérents avec RedStar pour VS Code, agréables à utiliser quotidiennement, lisibles en mode clair comme en mode sombre, et distribuables sous forme de fichiers `.theme` et `.themepack`.
@@ -31,6 +41,17 @@ Vérifier systématiquement :
 - le contraste des icônes et du bureau ;
 - la cohérence entre les quatre variantes ;
 - la compression et le poids des fichiers.
+
+Avant de télécharger une nouvelle image, produire une sélection de candidats avec :
+
+- URL de la page source et URL du fichier ;
+- auteur, licence et conditions de redistribution ;
+- résolution native et ratio ;
+- variante RedStar recommandée ;
+- description du cadrage, de la zone d'icônes et du potentiel de recadrage ;
+- score artistique sur 10 et justification du choix.
+
+Ne retenir une image que si elle obtient au moins 7/10 sur la direction artistique et 7/10 sur l'adéquation au bureau Windows.
 
 ## Contexte du dépôt
 
@@ -53,15 +74,16 @@ Les installateurs `.cmd` sont la méthode d'installation locale recommandée. Le
 3. Auditer les quatre fichiers `.theme`, les images, les packages et les scripts.
 4. Comparer chaque thème à la direction artistique et aux objectifs ci-dessus.
 5. Produire un rapport avec un score sur 100, les points conformes, les problèmes classés par gravité et les recommandations associées aux fichiers.
-6. Rechercher des images uniquement si nécessaire, en vérifiant leur provenance et leur réutilisabilité.
-7. Implémenter les améliorations justifiées sans modifier le périmètre.
-8. Regénérer les packages et exécuter les validations disponibles.
-9. Réaliser une seconde analyse complète après modification.
-10. Corriger les problèmes introduits ou restants.
-11. Vérifier le diff complet avant commit.
-12. Créer un commit descriptif uniquement si toutes les validations réussissent.
-13. Pousser uniquement vers le remote et la branche prévus.
-14. Réanalyser l'état final après le push et signaler les améliorations restantes.
+6. Pour toute passe artistique, utiliser le rôle `image-art-director` décrit dans `IMAGE-DIRECTION-PROMPT.md`.
+7. Rechercher des images uniquement si nécessaire, en vérifiant leur provenance et leur réutilisabilité.
+8. Implémenter les améliorations justifiées sans modifier le périmètre.
+9. Regénérer les packages et exécuter les validations disponibles.
+10. Réaliser une seconde analyse complète après modification.
+11. Corriger les problèmes introduits ou restants.
+12. Vérifier le diff complet avant commit.
+13. Créer un commit descriptif uniquement si toutes les validations réussissent.
+14. Pousser uniquement vers le remote et la branche prévus.
+15. Réanalyser l'état final après le push et signaler les améliorations restantes.
 
 ## Règles de sécurité et de publication
 
